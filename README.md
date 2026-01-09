@@ -28,8 +28,8 @@ You will need a C++ compiler and CMake installed on your system to build the pro
 1.  **Clone the repository**:
 
     ```bash
-    git clone https://github.com/your-username/rubiks-cube-solver.git
-    cd rubiks-cube-solver
+    git clone https://github.com/prathamv21/Rubiks-Cube-Solver.git
+    cd Rubiks-Cube-Solver
     ```
 
 2.  **Create a build directory**:
